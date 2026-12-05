@@ -1,0 +1,287 @@
+[
+  {
+    "station_name": "Civil Court (District Court)",
+    "marathi_name": "दिवाणी न्यायालय (सिव्हिल कोर्ट)",
+    "lines": [
+      "Purple Line (PCMC - Swargate)",
+      "Aqua Line (Vanaz - Ramwadi)",
+      "Line 3 Interchange (Hinjewadi - Civil Court)"
+    ],
+    "is_interchange": true,
+    "exits": [
+      {
+        "gate": "Gate A / Gate 1 (District Court & Shivajinagar Side)",
+        "landmark": "Pune District Court Gate, Nyaymurti Ranade Path",
+        "road_side": "North-West side facing Shivajinagar / Sangamwadi Bridge",
+        "feeder_notes": "Best exit for PMPML buses toward Shivajinagar, SPPU, Aundh, Baner, and Hinjewadi (Routes 11, 115, 43)."
+      },
+      {
+        "gate": "Gate B / Gate 2 (Kamgar Putala & Kasba Peth Side)",
+        "landmark": "Kamgar Putala, PMC / MaNaPa Walking Link",
+        "road_side": "South-West side toward Dengle Bridge & MaNaPa",
+        "feeder_notes": "Take this exit for MaNaPa Bus Terminus, Shaniwar Wada, and Deccan-bound buses (Routes 4, 81, 94)."
+      },
+      {
+        "gate": "Gate C / Interchange Concourse (Line 3 & Pune Station Side)",
+        "landmark": "Line 3 Hinjewadi Concourse & Sangamwadi Road",
+        "road_side": "East side facing Pune Station & RTO",
+        "feeder_notes": "Follow purple/pink interchange signs for Hinjewadi Line-3 platform or exit east for Pune Railway Station (1.2 km)."
+      }
+    ],
+    "ticketing_notes": "Interchange hub between underground Purple Line, elevated Aqua Line, and Line-3 Hinjewadi corridor. Check platform level before tapping out."
+  },
+  {
+    "station_name": "Shivajinagar",
+    "marathi_name": "शिवाजीनगर",
+    "lines": [
+      "Purple Line (PCMC - Swargate)",
+      "Line 3 (Hinjewadi - Civil Court)"
+    ],
+    "is_interchange": true,
+    "exits": [
+      {
+        "gate": "Gate 1 (Shivajinagar Railway Station & MSRTC ST Stand)",
+        "landmark": "Shivajinagar Railway Station Forecourt",
+        "road_side": "West side of Old Mumbai-Pune Highway",
+        "feeder_notes": "Direct access to local trains, ST buses, and auto stand."
+      },
+      {
+        "gate": "Gate 2 (Bank of Maharashtra / Agriculture College Side)",
+        "landmark": "Lokmangal / Simla Office Chowk",
+        "road_side": "South side facing Ganeshkhind Road & JM Road",
+        "feeder_notes": "Walk 3 mins to Simla Office bus stop for SPPU, Aundh, Baner, and Hinjewadi PMPML routes (21/21A, 100, 114, 115)."
+      }
+    ],
+    "ticketing_notes": "Connects central Shivajinagar to Civil Court in one stop."
+  },
+  {
+    "station_name": "Swargate",
+    "marathi_name": "स्वारगेट",
+    "lines": [
+      "Purple Line (PCMC - Swargate)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate A (PMPML Bus Terminus & Jedhe Chowk)",
+        "landmark": "Swargate PMPML Depot & MSRTC Stand",
+        "road_side": "East side facing Satara Road / Solapur Road junction",
+        "feeder_notes": "Direct subway link to PMPML bays for Hadapsar (208), Katraj (2, 43), and Pune Station (1, 3)."
+      },
+      {
+        "gate": "Gate B (Tilak Road & Sarasbaug Side)",
+        "landmark": "Nehru Stadium & Sarasbaug Gate",
+        "road_side": "West side facing Tilak Road",
+        "feeder_notes": "Best exit for Deccan/FC Road buses (Route 10, 21/21A) and Sinhagad Road (Route 50)."
+      }
+    ],
+    "ticketing_notes": "Multi-modal underground hub; confirm bay number before crossing Jedhe Chowk."
+  },
+  {
+    "station_name": "Pune Railway Station",
+    "marathi_name": "पुणे रेल्वे स्टेशन",
+    "lines": [
+      "Aqua Line (Vanaz - Ramwadi)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (Main Railway Forecourt & PMPML Depot)",
+        "landmark": "Pune Junction Main Entrance & PMPML Terminus",
+        "road_side": "South side facing Sassoon Hospital",
+        "feeder_notes": "Immediate access to PMPML bays for Route 203 (Hadapsar/Shewalewadi), Route 1 (Swargate), and Route 115 (Hinjewadi)."
+      },
+      {
+        "gate": "Gate 2 (Tadiwala Road / Ruby Hall Side)",
+        "landmark": "Ruby Hall Clinic Approach",
+        "road_side": "North-East side toward Bund Garden",
+        "feeder_notes": "Auto pickup zone for Koregaon Park and Bund Garden."
+      }
+    ],
+    "ticketing_notes": "Direct footbridge from Metro concourse to Railway Station foot-over-bridge."
+  },
+  {
+    "station_name": "Deccan Gymkhana",
+    "marathi_name": "डेक्कन जिमखाना",
+    "lines": [
+      "Aqua Line (Vanaz - Ramwadi)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (JM Road / Goodluck Chowk Side)",
+        "landmark": "Sambhaji Park & Goodluck Cafe",
+        "road_side": "North side of Mutha Riverbank toward FC Road",
+        "feeder_notes": "Use for FC Road, Fergusson College, and northbound buses toward SPPU/Hinjewadi (Routes 10, 87, 208)."
+      },
+      {
+        "gate": "Gate 2 (Karve Road / Garware Bridge Side)",
+        "landmark": "Deccan PMPML Corner & Bhandarkar Road",
+        "road_side": "South-West side toward Tilak Road & Kothrud",
+        "feeder_notes": "Use for Tilak Road (Swargate) and Karve Road (Kothrud)."
+      }
+    ],
+    "ticketing_notes": "Avoid crossing busy JM Road at street level; use the Metro skywalk."
+  },
+  {
+    "station_name": "Garware College",
+    "marathi_name": "गरवारे कॉलेज",
+    "lines": [
+      "Aqua Line (Vanaz - Ramwadi)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate A (Karve Road / Garware College Main Gate)",
+        "landmark": "MES Abasaheb Garware College",
+        "road_side": "North side of Karve Road (Kothrud-bound)",
+        "feeder_notes": "Direct boarding for Kothrud/Warje buses (Routes 81, 94, 108, 143)."
+      },
+      {
+        "gate": "Gate B (Alka Talkies / Prabhat Road Side)",
+        "landmark": "Khandoji Baba Chowk",
+        "road_side": "South-East side toward Tilak Road & Deccan",
+        "feeder_notes": "Walk 200m to Alka Talkies Chowk for Swargate and Katraj buses."
+      }
+    ],
+    "ticketing_notes": "Elevated station over Karve Road; pick gate matching your travel direction."
+  },
+  {
+    "station_name": "Vanaz",
+    "marathi_name": "वनाज",
+    "lines": [
+      "Aqua Line (Vanaz - Ramwadi)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (Paud Road / Kothrud Depot Side)",
+        "landmark": "Vanaz Corner & Kothrud PMPML Depot",
+        "road_side": "West side toward Chandni Chowk & Bhusari Colony",
+        "feeder_notes": "Feeder autos and PMPML Route 30 / 81 / 94 toward Chandni Chowk, Bavdhan, and Pirangut."
+      },
+      {
+        "gate": "Gate 2 (MIT / Rambaug Colony Side)",
+        "landmark": "MIT College Road",
+        "road_side": "South side of Paud Road",
+        "feeder_notes": "Short auto ride (₹30 minimum) to MIT-WPU and Ideal Colony."
+      }
+    ],
+    "ticketing_notes": "Western terminal of Aqua Line."
+  },
+  {
+    "station_name": "SPPU (Pune University)",
+    "marathi_name": "सावित्रीबाई फुले पुणे विद्यापीठ",
+    "lines": [
+      "Line 3 (Hinjewadi - Civil Court)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (University Main Gate / Ganeshkhind Road)",
+        "landmark": "Savitribai Phule Pune University Main Gate",
+        "road_side": "West side toward Aundh & Pashan",
+        "feeder_notes": "Board PMPML 21/21A, 100, 113 toward Parihar Chowk Aundh and Sangvi."
+      },
+      {
+        "gate": "Gate 2 (Senapati Bapat Road / Chaturshringi Side)",
+        "landmark": "SB Road Junction & JW Marriott Side",
+        "road_side": "South-East side toward Deccan & Shivajinagar",
+        "feeder_notes": "Take this side for FC Road, SB Road, and Shivajinagar return buses."
+      }
+    ],
+    "ticketing_notes": "Major interchange junction with Ganeshkhind flyover; follow elevated footbridge signs carefully."
+  },
+  {
+    "station_name": "Aundh (Bremen Chowk)",
+    "marathi_name": "औंध (ब्रेमेन चौक)",
+    "lines": [
+      "Line 3 (Hinjewadi - Civil Court)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (Parihar Chowk & ITI Road Side)",
+        "landmark": "Bremen Chowk / Parihar Chowk Aundh",
+        "road_side": "North-West side toward MediPoint & Westend Mall",
+        "feeder_notes": "Connects directly to PMPML 21/21A (MediPoint) and Aundh residential sectors."
+      },
+      {
+        "gate": "Gate 2 (Spicer College / Sangvi Phata Side)",
+        "landmark": "Aundh-Ravet Road Approach",
+        "road_side": "East side toward Old Sangvi",
+        "feeder_notes": "Auto and feeder buses toward Sangvi and Dapodi."
+      }
+    ],
+    "ticketing_notes": "Elevated Line-3 station serving Aundh commercial hub."
+  },
+  {
+    "station_name": "Balewadi High Street",
+    "marathi_name": "बालेवाडी हाय स्ट्रीट",
+    "lines": [
+      "Line 3 (Hinjewadi - Civil Court)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (Balewadi High Street Corporate Plaza)",
+        "landmark": "Panchshil Business Park & High Street",
+        "road_side": "North side of Baner-Balewadi Corridor",
+        "feeder_notes": "Walkable access to offices and restaurants; PMPML 114 & 115 stop outside."
+      },
+      {
+        "gate": "Gate 2 (Balewadi Stadium & Baner Road Side)",
+        "landmark": "Shree Shiv Chhatrapati Sports Complex",
+        "road_side": "West side toward Wakad & Mumbai-Bangalore Highway",
+        "feeder_notes": "Board Route 299 toward Katraj/Warje or Route 115 toward Wakad/Hinjewadi."
+      }
+    ],
+    "ticketing_notes": "Check highway-side vs Baner-side exit before descending."
+  },
+  {
+    "station_name": "Wakad Chowk",
+    "marathi_name": "वाकड चौक",
+    "lines": [
+      "Line 3 (Hinjewadi - Civil Court)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (Hinjewadi Bridge / Bhumkar Chowk Side)",
+        "landmark": "Wakad Flyover & Hinjewadi Entry Road",
+        "road_side": "West side across NH-48 bypass toward Hinjewadi Phase 1",
+        "feeder_notes": "Wait here for PMPML 100, 115, 208 entering Hinjewadi IT Park."
+      },
+      {
+        "gate": "Gate 2 (Wakad Gaon / Phoenix Mall Side)",
+        "landmark": "Wakad Chowk & Datta Mandir Road",
+        "road_side": "East side toward Pimple Saudagar & Baner",
+        "feeder_notes": "Shared autos and buses toward Aundh and PCMC."
+      }
+    ],
+    "ticketing_notes": "Bypass highway is divided; use the Metro concourse to cross NH-48 safely."
+  },
+  {
+    "station_name": "Maan / Hinjewadi",
+    "marathi_name": "माण / हिंजवडी",
+    "lines": [
+      "Line 3 (Hinjewadi - Civil Court)"
+    ],
+    "is_interchange": false,
+    "exits": [
+      {
+        "gate": "Gate 1 (Hinjewadi Phase 2 & Infosys Circle Side)",
+        "landmark": "Wipro Circle / Infosys Phase 2 Road",
+        "road_side": "South-East IT Park Campus Side",
+        "feeder_notes": "Feeder shuttles and PMPML 100 / 115 / 208 serve Phase 1, Phase 2, and Phase 3 Megapolis."
+      },
+      {
+        "gate": "Gate 2 (Maan Gaon & Phase 3 Megapolis Side)",
+        "landmark": "Maan Village Road & Tech Mahindra / TCS",
+        "road_side": "West side toward Phase 3 Terminal",
+        "feeder_notes": "Confirm meter auto rate before boarding short IT-campus hops (₹30 min for 1.5 km)."
+      }
+    ],
+    "ticketing_notes": "Last-mile auto demand spikes 5:30 PM – 8:30 PM; insist on meter or official tariff."
+  }
+]

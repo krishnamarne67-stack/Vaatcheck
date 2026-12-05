@@ -1,0 +1,42 @@
+{
+  "city": "Pune & PCMC (Maharashtra RTO)",
+  "currency": "INR",
+  "auto_rickshaw": {
+    "minimum_fare_inr": 30,
+    "minimum_distance_km": 1.5,
+    "per_extra_km_inr": 20,
+    "waiting_charge_per_min_inr": 2,
+    "night_surcharge_percent": 25,
+    "night_hours": "00:00 to 05:00",
+    "luggage_charge_note": "₹3 per extra large bag (over 60x40 cm); hand luggage is free.",
+    "formula_note": "If distance <= 1.5 km, fare = ₹30. Otherwise fare = 30 + round((distance_km - 1.5) * 20). Add 25% between midnight and 5 AM."
+  },
+  "pmpml_bus": {
+    "ordinary_non_ac_slabs": [
+      { "distance_km": "0 - 2 km", "fare_inr": 5 },
+      { "distance_km": "2 - 6 km", "fare_inr": 10 },
+      { "distance_km": "6 - 10 km", "fare_inr": 15 },
+      { "distance_km": "10 - 14 km", "fare_inr": 20 },
+      { "distance_km": "14 - 20 km", "fare_inr": 25 },
+      { "distance_km": "20 - 30 km", "fare_inr": 30 },
+      { "distance_km": "30+ km (Express / Hinjewadi)", "fare_inr": "35 - 45" }
+    ],
+    "ac_ebus_note": "AC / Olectra e-Buses start at ₹10 and cost ₹5–₹10 more per slab (up to ₹50).",
+    "daily_passes": {
+      "pmc_or_pcmc_single_zone": 40,
+      "all_pune_and_pcmc": 50,
+      "airport_and_ac_pass": 120
+    }
+  },
+  "pune_metro": {
+    "fare_slabs": [
+      { "distance_km": "0 - 2 km", "fare_inr": 10 },
+      { "distance_km": "2 - 4 km", "fare_inr": 15 },
+      { "distance_km": "4 - 7 km", "fare_inr": 20 },
+      { "distance_km": "7 - 12 km", "fare_inr": 25 },
+      { "distance_km": "12 - 18 km", "fare_inr": 30 },
+      { "distance_km": "18+ km", "fare_inr": 35 }
+    ],
+    "discount_note": "10% discount on Puneri Metro Card / WhatsApp & digital QR tickets; 30% student discount."
+  }
+}

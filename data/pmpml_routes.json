@@ -1,0 +1,614 @@
+[
+  {
+    "route_no": "203",
+    "marathi_board": "२०३ शेवाळेवाडी - हडपसर - पुणे स्टेशन",
+    "origin": "Shewalewadi",
+    "destination": "Pune Station",
+    "via_chowks": [
+      "Shewalewadi",
+      "Hadapsar Gadital",
+      "Magarpatta",
+      "Fatima Nagar",
+      "Pulgate",
+      "GPO",
+      "Pune Station"
+    ],
+    "direction_notes": "If heading toward Pune Station / GPO / Pulgate, board on the city-bound side of Hadapsar Gadital (away from Solapur Road outskirt). For Shewalewadi / Hadapsar return, board at Pune Station Depot Bay 4.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "21/21A",
+    "marathi_board": "२१ / २१अ स्वारगेट - मेडीपॉईंट (औंध)",
+    "origin": "Swargate",
+    "destination": "MediPoint Aundh",
+    "via_chowks": [
+      "Swargate",
+      "MaNaPa (PMC)",
+      "Shivajinagar",
+      "SPPU (Pune University)",
+      "Parihar Chowk Aundh",
+      "MediPoint Aundh"
+    ],
+    "direction_notes": "Northbound toward Aundh/SPPU boards from Swargate Main Terminus Bay 2 or MaNaPa Metro side. Southbound toward Swargate stops opposite Parihar Chowk and crosses Bajirao Road.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "1",
+    "marathi_board": "१ पुणे स्टेशन - स्वारगेट (कॅम्प मार्गे)",
+    "origin": "Pune Station",
+    "destination": "Swargate",
+    "via_chowks": [
+      "Pune Station",
+      "Sassoon Hospital",
+      "MG Road Camp",
+      "Pulgate",
+      "Golibar Maidan",
+      "Seven Loves Chowk",
+      "Swargate"
+    ],
+    "direction_notes": "High-frequency loop through Camp. Toward Swargate, board outside Pune Station West Gate opposite Sassoon Hospital.",
+    "fare_slab_inr": "10-15"
+  },
+  {
+    "route_no": "2",
+    "marathi_board": "२ कात्रज - शिवाजीनगर",
+    "origin": "Katraj",
+    "destination": "Shivajinagar",
+    "via_chowks": [
+      "Katraj",
+      "Balajinagar",
+      "Padmavati",
+      "Swargate",
+      "Tilak Road",
+      "Alka Talkies",
+      "Deccan Gymkhana",
+      "JM Road",
+      "Shivajinagar"
+    ],
+    "direction_notes": "Major north-south spine along Satara Road and JM Road. Toward Shivajinagar, board on JM Road side; return toward Katraj uses FC Road / Tilak Road.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "3",
+    "marathi_board": "३ स्वारगेट - पुणे स्टेशन (नाना पेठ मार्गे)",
+    "origin": "Swargate",
+    "destination": "Pune Station",
+    "via_chowks": [
+      "Swargate",
+      "Jedhe Chowk",
+      "Nana Peth",
+      "KEM Hospital",
+      "Rasta Peth",
+      "Collector Office",
+      "Pune Station"
+    ],
+    "direction_notes": "Old-city route parallel to Route 1. Check board for 'पुणे स्टेशन' vs 'स्वारगेट' before boarding at Nana Peth.",
+    "fare_slab_inr": "10-15"
+  },
+  {
+    "route_no": "4",
+    "marathi_board": "४ पुणे स्टेशन - डेक्कन - स्वारगेट",
+    "origin": "Pune Station",
+    "destination": "Swargate",
+    "via_chowks": [
+      "Pune Station",
+      "Civil Court",
+      "MaNaPa (PMC)",
+      "Balgandharva",
+      "Deccan Gymkhana",
+      "Dandekar Bridge",
+      "Swargate"
+    ],
+    "direction_notes": "Connects Civil Court Metro directly to Deccan and Swargate. Verify 'डेक्कन' on the board so you do not take the Camp diversion.",
+    "fare_slab_inr": "10-20"
+  },
+  {
+    "route_no": "10",
+    "marathi_board": "१० स्वारगेट - गोखलेनगर (एफसी रोड)",
+    "origin": "Swargate",
+    "destination": "Gokhalenagar",
+    "via_chowks": [
+      "Swargate",
+      "Tilak Road",
+      "Alka Talkies",
+      "Deccan Gymkhana",
+      "FC Road",
+      "Senapati Bapat Road",
+      "Gokhalenagar"
+    ],
+    "direction_notes": "Runs one-way north along FC Road past Fergusson College Main Gate toward SB Road.",
+    "fare_slab_inr": "10-20"
+  },
+  {
+    "route_no": "11",
+    "marathi_board": "११ कात्रज - पिंपरी (शिवाजीनगर मार्गे)",
+    "origin": "Katraj",
+    "destination": "Pimpri",
+    "via_chowks": [
+      "Katraj",
+      "Swargate",
+      "Civil Court",
+      "Shivajinagar",
+      "Wakdewadi",
+      "Khadki",
+      "Dapodi",
+      "Pimpri"
+    ],
+    "direction_notes": "Long Old Mumbai-Pune Highway corridor. At Civil Court, board on the Shivajinagar-bound side near District Court Gate.",
+    "fare_slab_inr": "15-35"
+  },
+  {
+    "route_no": "19",
+    "marathi_board": "१९ येवलेवाडी - शिवाजीनगर",
+    "origin": "Yewalewadi",
+    "destination": "Shivajinagar",
+    "via_chowks": [
+      "Yewalewadi",
+      "Kondhwa",
+      "Swargate",
+      "Tilak Road",
+      "Deccan Gymkhana",
+      "JM Road",
+      "Shivajinagar"
+    ],
+    "direction_notes": "Serves Kondhwa commuters heading to Swargate and Deccan. Check for 'शिवाजीनगर' on the header for city-bound trips.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "24",
+    "marathi_board": "२४ कात्रज - येरवडा (पुणे स्टेशन मार्गे)",
+    "origin": "Katraj",
+    "destination": "Yerwada",
+    "via_chowks": [
+      "Katraj",
+      "Padmavati",
+      "Swargate",
+      "Seven Loves Chowk",
+      "Pune Station",
+      "Bund Garden",
+      "Yerwada"
+    ],
+    "direction_notes": "Direct link between Satara Road (Katraj/Swargate) and Pune Station / Yerwada without changing at MaNaPa.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "30",
+    "marathi_board": "३० मार्केटयार्ड - कोथरूड - पिरंगुट",
+    "origin": "Marketyard",
+    "destination": "Pirangut",
+    "via_chowks": [
+      "Marketyard",
+      "Swargate",
+      "Dandekar Bridge",
+      "Karve Statue",
+      "Kothrud Depot",
+      "Chandni Chowk",
+      "Pirangut"
+    ],
+    "direction_notes": "Runs along Paud Road past Kothrud Depot and Chandni Chowk. At Swargate, boards from Jedhe Chowk Paud-bound bay.",
+    "fare_slab_inr": "15-35"
+  },
+  {
+    "route_no": "43",
+    "marathi_board": "४३ कात्रज - भक्ती शक्ती निगडी",
+    "origin": "Katraj",
+    "destination": "Nigdi",
+    "via_chowks": [
+      "Katraj",
+      "Swargate",
+      "MaNaPa (PMC)",
+      "Shivajinagar",
+      "Wakdewadi",
+      "Dapodi",
+      "Pimpri",
+      "Chinchwad",
+      "Nigdi"
+    ],
+    "direction_notes": "High-frequency Rainbow BRT corridor bus. Boards from dedicated center BRT median stations on Satara Road and Old Pune-Mumbai Highway.",
+    "fare_slab_inr": "15-40"
+  },
+  {
+    "route_no": "50",
+    "marathi_board": "५० शनिवारवाडा - सिंहगड पायथा",
+    "origin": "Shaniwar Wada",
+    "destination": "Sinhagad Paytha",
+    "via_chowks": [
+      "Shaniwar Wada",
+      "Swargate",
+      "Sarasbaug",
+      "Dandekar Bridge",
+      "Vitthalwadi",
+      "Vadgaon Bk",
+      "Khadakwasla",
+      "Sinhagad Paytha"
+    ],
+    "direction_notes": "Sinhagad Road corridor. Heavy weekend tourist rush; board at Shaniwar Wada or Swargate Sarasbaug corner.",
+    "fare_slab_inr": "10-30"
+  },
+  {
+    "route_no": "64",
+    "marathi_board": "६४ स्वारगेट - कोथरूड - एनडीए गेट",
+    "origin": "Swargate",
+    "destination": "NDA Gate",
+    "via_chowks": [
+      "Swargate",
+      "Sarasbaug",
+      "Nal Stop",
+      "Karve Statue",
+      "Kothrud Stand",
+      "Warje Malwadi",
+      "Uttam Nagar",
+      "NDA Gate"
+    ],
+    "direction_notes": "Connects Swargate and Karve Road (Kothrud) toward Warje and NDA Gate. Watch out for short-turn buses ending at Kothrud Stand.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "81",
+    "marathi_board": "८१ पुणे स्टेशन - डेक्कन - कोथरूड डेपो",
+    "origin": "Pune Station",
+    "destination": "Kothrud Depot",
+    "via_chowks": [
+      "Pune Station",
+      "Civil Court",
+      "MaNaPa (PMC)",
+      "Deccan Gymkhana",
+      "Garware College",
+      "Nal Stop",
+      "Karve Statue",
+      "Vanaz",
+      "Kothrud Depot"
+    ],
+    "direction_notes": "Follows the Aqua Metro alignment via Karve Road. Ideal fallback when Metro is crowded or heading between Civil Court and Vanaz.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "87",
+    "marathi_board": "८७ डेक्कन - एफसी रोड - सुतारवाडी पाषाण",
+    "origin": "Deccan Gymkhana",
+    "destination": "Sutarwadi Pashan",
+    "via_chowks": [
+      "Deccan Gymkhana",
+      "FC Road",
+      "Senapati Bapat Road",
+      "Chaturshringi",
+      "SPPU (Pune University)",
+      "Pashan Circle",
+      "Sutarwadi"
+    ],
+    "direction_notes": "Exits Deccan onto FC Road one-way heading north toward University Chowk and Pashan.",
+    "fare_slab_inr": "10-20"
+  },
+  {
+    "route_no": "94",
+    "marathi_board": "९४ कोथरूड डेपो - पुणे स्टेशन",
+    "origin": "Kothrud Depot",
+    "destination": "Pune Station",
+    "via_chowks": [
+      "Kothrud Depot",
+      "Vanaz",
+      "Karve Statue",
+      "Nal Stop",
+      "Deccan Gymkhana",
+      "Balgandharva",
+      "Civil Court",
+      "Pune Station"
+    ],
+    "direction_notes": "Direct eastbound Kothrud-to-Pune Station service via Karve Road and Balgandharva.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "100",
+    "marathi_board": "१०० मनपा - औंध - हिंजवडी फेज ३",
+    "origin": "MaNaPa (PMC)",
+    "destination": "Hinjewadi Phase 3",
+    "via_chowks": [
+      "MaNaPa (PMC)",
+      "Shivajinagar",
+      "SPPU (Pune University)",
+      "Bremen Chowk Aundh",
+      "Wakad Bridge",
+      "Bhumkar Chowk",
+      "Hinjewadi Phase 1",
+      "Hinjewadi Phase 2",
+      "Hinjewadi Phase 3"
+    ],
+    "direction_notes": "Primary IT Park corridor via Aundh and Wakad. Confirm 'फेज ३' (Phase 3) vs short-turn 'फेज १' on the LED/board.",
+    "fare_slab_inr": "15-35"
+  },
+  {
+    "route_no": "103",
+    "marathi_board": "१०३ कात्रज - वारजे - कोथरूड डेपो",
+    "origin": "Katraj",
+    "destination": "Kothrud Depot",
+    "via_chowks": [
+      "Katraj",
+      "Navale Bridge",
+      "Warje",
+      "Karve Nagar",
+      "Karve Statue",
+      "Vanaz",
+      "Kothrud Depot"
+    ],
+    "direction_notes": "Uses Mumbai-Bangalore Bypass from Katraj to Warje, avoiding central city traffic.",
+    "fare_slab_inr": "15-25"
+  },
+  {
+    "route_no": "108",
+    "marathi_board": "१०८ पुणे स्टेशन - सुतारदरा कोथरूड",
+    "origin": "Pune Station",
+    "destination": "Sutardara Kothrud",
+    "via_chowks": [
+      "Pune Station",
+      "Civil Court",
+      "Balgandharva",
+      "Deccan Gymkhana",
+      "Garware College",
+      "Nal Stop",
+      "Anand Nagar",
+      "Sutardara"
+    ],
+    "direction_notes": "Serves inner Kothrud beyond Anand Nagar. Boards from Pune Station Main Stand Bay 7.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "113",
+    "marathi_board": "११३ मनपा - औंध - सांगवी",
+    "origin": "MaNaPa (PMC)",
+    "destination": "Sangvi",
+    "via_chowks": [
+      "MaNaPa (PMC)",
+      "Shivajinagar",
+      "SPPU (Pune University)",
+      "Parihar Chowk Aundh",
+      "Sangvi Phata",
+      "New Sangvi"
+    ],
+    "direction_notes": "Runs along Ganeshkhind Road past SPPU into Aundh and New Sangvi.",
+    "fare_slab_inr": "10-20"
+  },
+  {
+    "route_no": "114",
+    "marathi_board": "११४ मनपा - बाणेर - बालेवाडी - म्हाळुंगे",
+    "origin": "MaNaPa (PMC)",
+    "destination": "Mhalunge",
+    "via_chowks": [
+      "MaNaPa (PMC)",
+      "Shivajinagar",
+      "SPPU (Pune University)",
+      "Baner Phata",
+      "Baner Gaon",
+      "Balewadi High Street",
+      "Balewadi Phata",
+      "Mhalunge"
+    ],
+    "direction_notes": "Dedicated Baner Road and Balewadi High Street feeder. Board on the Shivajinagar-University side when heading west.",
+    "fare_slab_inr": "15-30"
+  },
+  {
+    "route_no": "115",
+    "marathi_board": "११५ पुणे स्टेशन - बाणेर - हिंजवडी फेज ३",
+    "origin": "Pune Station",
+    "destination": "Hinjewadi Phase 3",
+    "via_chowks": [
+      "Pune Station",
+      "Civil Court",
+      "Shivajinagar",
+      "SPPU (Pune University)",
+      "Baner",
+      "Balewadi Phata",
+      "Wakad",
+      "Hinjewadi Phase 1",
+      "Hinjewadi Phase 2",
+      "Hinjewadi Phase 3"
+    ],
+    "direction_notes": "Direct AC/non-AC express from Pune Station & Civil Court to Hinjewadi Phases 1, 2, and 3 via Baner and Wakad.",
+    "fare_slab_inr": "20-40"
+  },
+  {
+    "route_no": "143",
+    "marathi_board": "१४३ पुणे स्टेशन - डेक्कन - वारजे",
+    "origin": "Pune Station",
+    "destination": "Warje",
+    "via_chowks": [
+      "Pune Station",
+      "Civil Court",
+      "Alka Talkies",
+      "Garware College",
+      "Nal Stop",
+      "Kothrud Stand",
+      "Warje"
+    ],
+    "direction_notes": "Useful for Garware College and Karve Nagar commuters returning from Pune Station or Civil Court.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "148",
+    "marathi_board": "१४८ हडपसर गाडीतळ - मुंढवा - पिंपरी",
+    "origin": "Hadapsar Gadital",
+    "destination": "Pimpri",
+    "via_chowks": [
+      "Hadapsar Gadital",
+      "Magarpatta",
+      "Mundhwa",
+      "Yerwada",
+      "Vishrantwadi",
+      "Bhosari",
+      "Pimpri"
+    ],
+    "direction_notes": "Bypasses central Pune via Magarpatta and Yerwada. Do not board if you want Swargate or Deccan.",
+    "fare_slab_inr": "15-40"
+  },
+  {
+    "route_no": "149",
+    "marathi_board": "१४९ हडपसर - पुणे स्टेशन - निगडी",
+    "origin": "Hadapsar Gadital",
+    "destination": "Nigdi",
+    "via_chowks": [
+      "Hadapsar Gadital",
+      "Fatima Nagar",
+      "Pulgate",
+      "Pune Station",
+      "Shivajinagar",
+      "Wakdewadi",
+      "Khadki",
+      "Pimpri",
+      "Nigdi"
+    ],
+    "direction_notes": "Connects Hadapsar directly through Pune Station and Shivajinagar toward PCMC. Check board direction carefully at Pune Station.",
+    "fare_slab_inr": "15-40"
+  },
+  {
+    "route_no": "151",
+    "marathi_board": "१५१ पुणे स्टेशन - विश्रांतवाडी - आळंदी",
+    "origin": "Pune Station",
+    "destination": "Alandi",
+    "via_chowks": [
+      "Pune Station",
+      "Bund Garden",
+      "Yerwada",
+      "Vishrantwadi",
+      "Dighi",
+      "Charholi",
+      "Alandi"
+    ],
+    "direction_notes": "High-frequency BRT route on Alandi Road. Boards from Pune Station East Bay.",
+    "fare_slab_inr": "15-30"
+  },
+  {
+    "route_no": "158",
+    "marathi_board": "१५८ मनपा - पुणे स्टेशन - लोहगाव विमानतळ",
+    "origin": "MaNaPa (PMC)",
+    "destination": "Lohegaon Airport",
+    "via_chowks": [
+      "MaNaPa (PMC)",
+      "Civil Court",
+      "Pune Station",
+      "Yerwada",
+      "Viman Nagar",
+      "Lohegaon Airport"
+    ],
+    "direction_notes": "Airport feeder passing Civil Court and Pune Station. Confirm 'विमानतळ' on AC shuttle boards.",
+    "fare_slab_inr": "15-35"
+  },
+  {
+    "route_no": "163",
+    "marathi_board": "१६३ पुणे स्टेशन - खराडी - वाघोली",
+    "origin": "Pune Station",
+    "destination": "Wagholi",
+    "via_chowks": [
+      "Pune Station",
+      "Bund Garden",
+      "Yerwada",
+      "Ramwadi",
+      "Kharadi Bypass",
+      "Wagholi"
+    ],
+    "direction_notes": "Nagar Road BRT corridor serving Viman Nagar and Kharadi IT Park.",
+    "fare_slab_inr": "15-30"
+  },
+  {
+    "route_no": "165",
+    "marathi_board": "१६५ वडगावशेरी - पुणे स्टेशन - मनपा",
+    "origin": "Wadgaonsheri",
+    "destination": "MaNaPa (PMC)",
+    "via_chowks": [
+      "Wadgaonsheri",
+      "Kalyani Nagar",
+      "Yerwada",
+      "Pune Station",
+      "Civil Court",
+      "MaNaPa (PMC)"
+    ],
+    "direction_notes": "Connects Kalyani Nagar and Yerwada directly to Pune Station and Civil Court Metro.",
+    "fare_slab_inr": "10-25"
+  },
+  {
+    "route_no": "185",
+    "marathi_board": "१८५ हडपसर गाडीतळ - मांजरी बुद्रुक",
+    "origin": "Hadapsar Gadital",
+    "destination": "Manjari Bk",
+    "via_chowks": [
+      "Hadapsar Gadital",
+      "Magarpatta",
+      "Manjari Phata",
+      "Shewalewadi",
+      "Manjari Bk"
+    ],
+    "direction_notes": "Short east-Pune feeder from Hadapsar Gadital toward Manjari and Shewalewadi.",
+    "fare_slab_inr": "10-15"
+  },
+  {
+    "route_no": "201",
+    "marathi_board": "२०१ भेकरईनगर - हडपसर - आळंदी",
+    "origin": "Bhekrainagar",
+    "destination": "Alandi",
+    "via_chowks": [
+      "Bhekrainagar",
+      "Hadapsar Gadital",
+      "Magarpatta",
+      "Mundhwa",
+      "Yerwada",
+      "Vishrantwadi",
+      "Alandi"
+    ],
+    "direction_notes": "Runs from Hadapsar north via Magarpatta and Yerwada; does not enter Pune Station or Swargate.",
+    "fare_slab_inr": "15-35"
+  },
+  {
+    "route_no": "204",
+    "marathi_board": "२०४ भेकरईनगर - स्वारगेट - औंध - चिंचवड",
+    "origin": "Bhekrainagar",
+    "destination": "Chinchwad",
+    "via_chowks": [
+      "Bhekrainagar",
+      "Hadapsar Gadital",
+      "Swargate",
+      "Shivajinagar",
+      "Aundh",
+      "Kalewadi",
+      "Chinchwad"
+    ],
+    "direction_notes": "Cross-city connector linking Hadapsar, Swargate, Shivajinagar, and Aundh toward Chinchwad.",
+    "fare_slab_inr": "15-40"
+  },
+  {
+    "route_no": "208",
+    "marathi_board": "२०८ हडपसर - स्वारगेट - हिंजवडी फेज २",
+    "origin": "Hadapsar Gadital",
+    "destination": "Hinjewadi Phase 2",
+    "via_chowks": [
+      "Hadapsar Gadital",
+      "Fatima Nagar",
+      "Pulgate",
+      "Swargate",
+      "Deccan Gymkhana",
+      "FC Road",
+      "SPPU (Pune University)",
+      "Baner",
+      "Wakad",
+      "Hinjewadi Phase 1",
+      "Hinjewadi Phase 2"
+    ],
+    "direction_notes": "Long east-to-west IT corridor. Verify whether the board reads 'हिंजवडी' (westbound) or 'हडपसर' (eastbound) at Swargate and Deccan.",
+    "fare_slab_inr": "20-45"
+  },
+  {
+    "route_no": "299",
+    "marathi_board": "२९९ कात्रज - बालेवाडी - वाकड",
+    "origin": "Katraj",
+    "destination": "Wakad",
+    "via_chowks": [
+      "Katraj",
+      "Ambegaon",
+      "Warje",
+      "Chandni Chowk",
+      "Bavdhan",
+      "Sus Phata",
+      "Balewadi Stadium",
+      "Wakad Chowk"
+    ],
+    "direction_notes": "Express highway bypass route connecting Katraj and Kothrud-outer directly to Balewadi and Wakad Chowk.",
+    "fare_slab_inr": "20-40"
+  }
+]

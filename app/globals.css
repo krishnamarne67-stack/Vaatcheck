@@ -1,0 +1,83 @@
+@import "tailwindcss";
+
+@theme inline {
+  --font-sans: var(--font-space-grotesk), var(--font-noto-devanagari), system-ui, sans-serif;
+  --font-display: var(--font-space-grotesk), system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), ui-monospace, monospace;
+  --font-devanagari: var(--font-noto-devanagari), var(--font-space-grotesk), sans-serif;
+}
+
+:root {
+  --bg-shell: #141517;
+  --bg-card: #1f2124;
+  --border-card: #2c2f33;
+  --accent-sage: #c8d6ce;
+  --accent-mustard: #f7c948;
+  --accent-coral: #f66b53;
+  --accent-periwinkle: #7d8bf9;
+  --text-white: #f7f7f5;
+}
+
+body {
+  background-color: var(--bg-shell);
+  color: var(--text-white);
+}
+
+@keyframes scanBeam {
+  0% {
+    top: 6%;
+    opacity: 0.75;
+  }
+  50% {
+    top: 88%;
+    opacity: 1;
+  }
+  100% {
+    top: 6%;
+    opacity: 0.75;
+  }
+}
+
+@keyframes slideUpSheet {
+  0% {
+    opacity: 0;
+    transform: translateY(28px) scale(0.985);
+  }
+  100% {
+    opacity: 1;
+    transform: translateY(0) scale(1);
+  }
+}
+
+@keyframes loaderSweep {
+  0% {
+    width: 6%;
+  }
+  55% {
+    width: 72%;
+  }
+  100% {
+    width: 100%;
+  }
+}
+
+.animate-scan-beam {
+  animation: scanBeam 1.9s ease-in-out infinite;
+}
+
+.animate-slide-up {
+  animation: slideUpSheet 0.34s cubic-bezier(0.16, 1, 0.3, 1) forwards;
+}
+
+.animate-loader-sweep {
+  animation: loaderSweep 2.4s cubic-bezier(0.22, 1, 0.36, 1) forwards;
+}
+
+.no-scrollbar::-webkit-scrollbar {
+  display: none;
+}
+
+.no-scrollbar {
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
